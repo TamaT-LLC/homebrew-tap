@@ -6,14 +6,14 @@ class Depgraph < Formula
   depends_on "node@24"
 
   if OS.mac?
-    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.4/depgraph-0.7.4-aarch64-apple-darwin.tar.gz"
-    sha256 "da77491ec319f6f85c9902a0a0cfb0d6a4cb2b05f8fd7ebad5a884919cfd89cb"
+    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.6/depgraph-0.7.6-aarch64-apple-darwin.tar.gz"
+    sha256 "8fd757950b757bfb79fe3ad8ec182f1cc2574a5cbf0109604550dd659bf686da"
   elsif Hardware::CPU.arm?
-    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.4/depgraph-0.7.4-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "8620c44e7dde3fa6e045292e840cf3bc2692cdf53803ab5854baa953eacc24bd"
+    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.6/depgraph-0.7.6-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "dba8e5407bccdb272cf115c0ab8a5e80905f29a73283d8c157821f9377a4514d"
   else
-    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.4/depgraph-0.7.4-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "0ae2badabfcf324467a938c37a5c910a70aecf561be001060039ff1cfa8150e8"
+    url "https://github.com/TamaT-LLC/depgraph-cli/releases/download/v0.7.6/depgraph-0.7.6-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c461399a561eed32fa87d772728aa614195a7caeca9fc1a49b1f8dd8e22c7dec"
   end
 
   on_macos do
